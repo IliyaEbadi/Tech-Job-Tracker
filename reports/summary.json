@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-20 19:05",
+  "generated_at": "2026-11-24 21:10",
   "totals": {
-    "active_jobs": 15,
+    "active_jobs": 16,
     "explicitly_junior": 0,
     "added": 1,
     "removed": 0,
     "changed": 0,
-    "unchanged": 14
+    "unchanged": 15
   },
   "by_source": [
     {
@@ -15,7 +15,7 @@
     },
     {
       "source": "greenhouse",
-      "jobs": 4
+      "jobs": 5
     }
   ],
   "top_companies": [
@@ -28,11 +28,11 @@
       "jobs": 4
     },
     {
-      "company": "D2L",
-      "jobs": 2
+      "company": "StackAdapt",
+      "jobs": 3
     },
     {
-      "company": "StackAdapt",
+      "company": "D2L",
       "jobs": 2
     },
     {
@@ -51,7 +51,7 @@
     },
     {
       "category": "Cloud and DevOps",
-      "jobs": 3
+      "jobs": 4
     },
     {
       "category": "Data and BI",
@@ -68,12 +68,12 @@
   ],
   "top_locations": [
     {
-      "location": "Remote (United States | Canada)",
+      "location": "Canada",
       "jobs": 4
     },
     {
-      "location": "Canada",
-      "jobs": 3
+      "location": "Remote (United States | Canada)",
+      "jobs": 4
     },
     {
       "location": "Toronto",
@@ -98,12 +98,12 @@
   ],
   "new_jobs": [
     {
-      "job_id": "68883c585886",
-      "title": "Full Stack Engineer",
+      "job_id": "3de49afeb52d",
+      "title": "DevOps Engineer (Services Team)",
       "company": "StackAdapt",
       "location": "Canada",
-      "category": "Software Development",
-      "url": "https://job-boards.greenhouse.io/stackadapt/jobs/4261506009"
+      "category": "Cloud and DevOps",
+      "url": "https://job-boards.greenhouse.io/stackadapt/jobs/4470989009"
     }
   ],
   "removed_jobs": [],
