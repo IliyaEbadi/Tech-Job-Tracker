@@ -1,6 +1,6 @@
 # Toronto Tech Job Intelligence - Latest Report
 
-<!-- generated-at --> _Last meaningful update: 2026-11-24 21:10 UTC_
+<!-- generated-at --> _Last meaningful update: 2026-11-26 20:10 UTC_
 
 Entry-level technology roles in Toronto and the GTA, collected from public
 job-board APIs. This file is regenerated only when the underlying data changes.
@@ -9,22 +9,22 @@ job-board APIs. This file is regenerated only when the underlying data changes.
 
 | Metric | Value |
 |---|---|
-| Active postings tracked | 16 |
-| New this run | 1 |
-| Removed / expired this run | 0 |
+| Active postings tracked | 15 |
+| New this run | 0 |
+| Removed / expired this run | 1 |
 | Updated postings | 0 |
 | Unchanged postings | 15 |
 | Explicitly junior / intern / new-grad titles | 0 |
 
 ## New this run
 
-| Role | Company | Location | Category | Posted |
-|---|---|---|---|---|
-| [DevOps Engineer (Services Team)](https://job-boards.greenhouse.io/stackadapt/jobs/4470989009) | StackAdapt | Canada | Cloud and DevOps | 2026-10-28 |
+_None._
 
 ## Removed or expired since the last run
 
-_None._
+| Role | Company | Location |
+|---|---|---|
+| DevOps Engineer (Services Team) | StackAdapt | Canada |
 
 ## Updated postings
 
@@ -36,8 +36,8 @@ _None._
 |---|---|
 | 1Password | 4 |
 | Cohere | 4 |
-| StackAdapt | 3 |
 | D2L | 2 |
+| StackAdapt | 2 |
 | Wealthsimple | 2 |
 | Loopio | 1 |
 
@@ -46,7 +46,7 @@ _None._
 | Category | Postings |
 |---|---|
 | Software Development | 8 |
-| Cloud and DevOps | 4 |
+| Cloud and DevOps | 3 |
 | Data and BI | 2 |
 | Frontend | 1 |
 | Support and Operations | 1 |
@@ -55,8 +55,8 @@ _None._
 
 | Location | Postings |
 |---|---|
-| Canada | 4 |
 | Remote (United States \| Canada) | 4 |
+| Canada | 3 |
 | Toronto | 3 |
 | Remote (Canada) | 2 |
 | Kitchener | 1 |
@@ -68,7 +68,7 @@ _None._
 | Source | Postings kept |
 |---|---|
 | ashby | 11 |
-| greenhouse | 5 |
+| greenhouse | 4 |
 
 ---
 
