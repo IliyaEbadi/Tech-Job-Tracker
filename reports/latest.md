@@ -1,6 +1,6 @@
 # Toronto Tech Job Intelligence - Latest Report
 
-<!-- generated-at --> _Last meaningful update: 2026-11-26 20:10 UTC_
+<!-- generated-at --> _Last meaningful update: 2026-11-28 18:56 UTC_
 
 Entry-level technology roles in Toronto and the GTA, collected from public
 job-board APIs. This file is regenerated only when the underlying data changes.
@@ -9,11 +9,11 @@ job-board APIs. This file is regenerated only when the underlying data changes.
 
 | Metric | Value |
 |---|---|
-| Active postings tracked | 15 |
+| Active postings tracked | 14 |
 | New this run | 0 |
 | Removed / expired this run | 1 |
 | Updated postings | 0 |
-| Unchanged postings | 15 |
+| Unchanged postings | 14 |
 | Explicitly junior / intern / new-grad titles | 0 |
 
 ## New this run
@@ -24,7 +24,7 @@ _None._
 
 | Role | Company | Location |
 |---|---|---|
-| DevOps Engineer (Services Team) | StackAdapt | Canada |
+| Software Test Developer | D2L | Kitchener |
 
 ## Updated postings
 
@@ -36,16 +36,16 @@ _None._
 |---|---|
 | 1Password | 4 |
 | Cohere | 4 |
-| D2L | 2 |
 | StackAdapt | 2 |
 | Wealthsimple | 2 |
+| D2L | 1 |
 | Loopio | 1 |
 
 ## Roles by category
 
 | Category | Postings |
 |---|---|
-| Software Development | 8 |
+| Software Development | 7 |
 | Cloud and DevOps | 3 |
 | Data and BI | 2 |
 | Frontend | 1 |
@@ -59,7 +59,6 @@ _None._
 | Canada | 3 |
 | Toronto | 3 |
 | Remote (Canada) | 2 |
-| Kitchener | 1 |
 | Kitchener, Toronto, Winnipeg, Vancouver... | 1 |
 | Toronto, ON Hub | 1 |
 
@@ -68,7 +67,7 @@ _None._
 | Source | Postings kept |
 |---|---|
 | ashby | 11 |
-| greenhouse | 4 |
+| greenhouse | 3 |
 
 ---
 

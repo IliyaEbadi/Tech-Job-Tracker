@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-26 20:10",
+  "generated_at": "2026-11-28 18:56",
   "totals": {
-    "active_jobs": 15,
+    "active_jobs": 14,
     "explicitly_junior": 0,
     "added": 0,
     "removed": 1,
     "changed": 0,
-    "unchanged": 15
+    "unchanged": 14
   },
   "by_source": [
     {
@@ -15,7 +15,7 @@
     },
     {
       "source": "greenhouse",
-      "jobs": 4
+      "jobs": 3
     }
   ],
   "top_companies": [
@@ -28,16 +28,16 @@
       "jobs": 4
     },
     {
-      "company": "D2L",
-      "jobs": 2
-    },
-    {
       "company": "StackAdapt",
       "jobs": 2
     },
     {
       "company": "Wealthsimple",
       "jobs": 2
+    },
+    {
+      "company": "D2L",
+      "jobs": 1
     },
     {
       "company": "Loopio",
@@ -47,7 +47,7 @@
   "by_category": [
     {
       "category": "Software Development",
-      "jobs": 8
+      "jobs": 7
     },
     {
       "category": "Cloud and DevOps",
@@ -84,10 +84,6 @@
       "jobs": 2
     },
     {
-      "location": "Kitchener",
-      "jobs": 1
-    },
-    {
       "location": "Kitchener, Toronto, Winnipeg, Vancouver, Canada Remote",
       "jobs": 1
     },
@@ -99,10 +95,10 @@
   "new_jobs": [],
   "removed_jobs": [
     {
-      "job_id": "3de49afeb52d",
-      "title": "DevOps Engineer (Services Team)",
-      "company": "StackAdapt",
-      "location": "Canada"
+      "job_id": "48246df40e84",
+      "title": "Software Test Developer",
+      "company": "D2L",
+      "location": "Kitchener"
     }
   ],
   "source_errors": []
