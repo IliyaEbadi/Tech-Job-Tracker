@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-28 18:56",
+  "generated_at": "2026-12-01 00:04",
   "totals": {
-    "active_jobs": 14,
+    "active_jobs": 15,
     "explicitly_junior": 0,
-    "added": 0,
-    "removed": 1,
+    "added": 1,
+    "removed": 0,
     "changed": 0,
     "unchanged": 14
   },
   "by_source": [
     {
       "source": "ashby",
-      "jobs": 11
+      "jobs": 12
     },
     {
       "source": "greenhouse",
@@ -21,7 +21,7 @@
   "top_companies": [
     {
       "company": "1Password",
-      "jobs": 4
+      "jobs": 5
     },
     {
       "company": "Cohere",
@@ -51,7 +51,7 @@
     },
     {
       "category": "Cloud and DevOps",
-      "jobs": 3
+      "jobs": 4
     },
     {
       "category": "Data and BI",
@@ -69,7 +69,7 @@
   "top_locations": [
     {
       "location": "Remote (United States | Canada)",
-      "jobs": 4
+      "jobs": 5
     },
     {
       "location": "Canada",
@@ -92,14 +92,16 @@
       "jobs": 1
     }
   ],
-  "new_jobs": [],
-  "removed_jobs": [
+  "new_jobs": [
     {
-      "job_id": "48246df40e84",
-      "title": "Software Test Developer",
-      "company": "D2L",
-      "location": "Kitchener"
+      "job_id": "08f54ef8c50a",
+      "title": "Security Engineer, Threat Intelligence",
+      "company": "1Password",
+      "location": "Remote (United States | Canada)",
+      "category": "Cloud and DevOps",
+      "url": "https://jobs.ashbyhq.com/1password/7b906b85-554c-4fbd-9d53-371e21aa882e"
     }
   ],
+  "removed_jobs": [],
   "source_errors": []
 }
