@@ -1,6 +1,6 @@
 # Toronto Tech Job Intelligence - Latest Report
 
-<!-- generated-at --> _Last meaningful update: 2026-12-01 00:04 UTC_
+<!-- generated-at --> _Last meaningful update: 2026-12-04 19:43 UTC_
 
 Entry-level technology roles in Toronto and the GTA, collected from public
 job-board APIs. This file is regenerated only when the underlying data changes.
@@ -9,22 +9,22 @@ job-board APIs. This file is regenerated only when the underlying data changes.
 
 | Metric | Value |
 |---|---|
-| Active postings tracked | 15 |
-| New this run | 1 |
-| Removed / expired this run | 0 |
+| Active postings tracked | 14 |
+| New this run | 0 |
+| Removed / expired this run | 1 |
 | Updated postings | 0 |
 | Unchanged postings | 14 |
 | Explicitly junior / intern / new-grad titles | 0 |
 
 ## New this run
 
-| Role | Company | Location | Category | Posted |
-|---|---|---|---|---|
-| [Security Engineer, Threat Intelligence](https://jobs.ashbyhq.com/1password/7b906b85-554c-4fbd-9d53-371e21aa882e) | 1Password | Remote (United States \| Canada) | Cloud and DevOps | 2026-11-30 |
+_None._
 
 ## Removed or expired since the last run
 
-_None._
+| Role | Company | Location |
+|---|---|---|
+| Data Scientist, Sales | Wealthsimple | Remote (Canada) |
 
 ## Updated postings
 
@@ -37,9 +37,9 @@ _None._
 | 1Password | 5 |
 | Cohere | 4 |
 | StackAdapt | 2 |
-| Wealthsimple | 2 |
 | D2L | 1 |
 | Loopio | 1 |
+| Wealthsimple | 1 |
 
 ## Roles by category
 
@@ -47,7 +47,7 @@ _None._
 |---|---|
 | Software Development | 7 |
 | Cloud and DevOps | 4 |
-| Data and BI | 2 |
+| Data and BI | 1 |
 | Frontend | 1 |
 | Support and Operations | 1 |
 
@@ -58,15 +58,15 @@ _None._
 | Remote (United States \| Canada) | 5 |
 | Canada | 3 |
 | Toronto | 3 |
-| Remote (Canada) | 2 |
 | Kitchener, Toronto, Winnipeg, Vancouver... | 1 |
+| Remote (Canada) | 1 |
 | Toronto, ON Hub | 1 |
 
 ## Sources
 
 | Source | Postings kept |
 |---|---|
-| ashby | 12 |
+| ashby | 11 |
 | greenhouse | 3 |
 
 ---
