@@ -1,6 +1,6 @@
 # Toronto Tech Job Intelligence - Latest Report
 
-<!-- generated-at --> _Last meaningful update: 2026-12-04 19:43 UTC_
+<!-- generated-at --> _Last meaningful update: 2026-12-08 00:30 UTC_
 
 Entry-level technology roles in Toronto and the GTA, collected from public
 job-board APIs. This file is regenerated only when the underlying data changes.
@@ -9,11 +9,11 @@ job-board APIs. This file is regenerated only when the underlying data changes.
 
 | Metric | Value |
 |---|---|
-| Active postings tracked | 14 |
+| Active postings tracked | 13 |
 | New this run | 0 |
 | Removed / expired this run | 1 |
 | Updated postings | 0 |
-| Unchanged postings | 14 |
+| Unchanged postings | 13 |
 | Explicitly junior / intern / new-grad titles | 0 |
 
 ## New this run
@@ -24,7 +24,7 @@ _None._
 
 | Role | Company | Location |
 |---|---|---|
-| Data Scientist, Sales | Wealthsimple | Remote (Canada) |
+| Finance Systems Analyst - Integrations and Automation | 1Password | Remote (United States \| Canada) |
 
 ## Updated postings
 
@@ -34,7 +34,7 @@ _None._
 
 | Company | Open tracked roles |
 |---|---|
-| 1Password | 5 |
+| 1Password | 4 |
 | Cohere | 4 |
 | StackAdapt | 2 |
 | D2L | 1 |
@@ -49,13 +49,12 @@ _None._
 | Cloud and DevOps | 4 |
 | Data and BI | 1 |
 | Frontend | 1 |
-| Support and Operations | 1 |
 
 ## Top locations
 
 | Location | Postings |
 |---|---|
-| Remote (United States \| Canada) | 5 |
+| Remote (United States \| Canada) | 4 |
 | Canada | 3 |
 | Toronto | 3 |
 | Kitchener, Toronto, Winnipeg, Vancouver... | 1 |
@@ -66,7 +65,7 @@ _None._
 
 | Source | Postings kept |
 |---|---|
-| ashby | 11 |
+| ashby | 10 |
 | greenhouse | 3 |
 
 ---

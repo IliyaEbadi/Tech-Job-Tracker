@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-04 19:43",
+  "generated_at": "2026-12-08 00:30",
   "totals": {
-    "active_jobs": 14,
+    "active_jobs": 13,
     "explicitly_junior": 0,
     "added": 0,
     "removed": 1,
     "changed": 0,
-    "unchanged": 14
+    "unchanged": 13
   },
   "by_source": [
     {
       "source": "ashby",
-      "jobs": 11
+      "jobs": 10
     },
     {
       "source": "greenhouse",
@@ -21,7 +21,7 @@
   "top_companies": [
     {
       "company": "1Password",
-      "jobs": 5
+      "jobs": 4
     },
     {
       "company": "Cohere",
@@ -60,16 +60,12 @@
     {
       "category": "Frontend",
       "jobs": 1
-    },
-    {
-      "category": "Support and Operations",
-      "jobs": 1
     }
   ],
   "top_locations": [
     {
       "location": "Remote (United States | Canada)",
-      "jobs": 5
+      "jobs": 4
     },
     {
       "location": "Canada",
@@ -95,10 +91,10 @@
   "new_jobs": [],
   "removed_jobs": [
     {
-      "job_id": "de39da12c7d5",
-      "title": "Data Scientist, Sales",
-      "company": "Wealthsimple",
-      "location": "Remote (Canada)"
+      "job_id": "cc27e73c2602",
+      "title": "Finance Systems Analyst - Integrations and Automation",
+      "company": "1Password",
+      "location": "Remote (United States | Canada)"
     }
   ],
   "source_errors": []
