@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "job_count": 13,
+  "job_count": 12,
   "jobs": [
     {
       "job_id": "c78743ac8938",
@@ -125,25 +125,6 @@
       "tags": [
         "remote",
         "software engineer"
-      ],
-      "summary": "WHO ARE WE? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI..."
-    },
-    {
-      "job_id": "090e0854e6a2",
-      "title": "Web Developer",
-      "company": "Cohere",
-      "location": "Toronto",
-      "url": "https://jobs.ashbyhq.com/cohere/4232d337-fbc7-4e8c-81d5-2903ab0eb6e8",
-      "source": "ashby",
-      "category": "Frontend",
-      "employment_type": "Full-time",
-      "workplace_type": "Remote",
-      "posted_at": "2026-10-27",
-      "first_seen": "2026-10-28",
-      "tags": [
-        "developer",
-        "remote",
-        "web developer"
       ],
       "summary": "WHO ARE WE? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI..."
     },
