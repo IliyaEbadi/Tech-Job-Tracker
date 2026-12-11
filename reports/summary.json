@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-08 22:23",
+  "generated_at": "2026-12-11 04:23",
   "totals": {
-    "active_jobs": 12,
+    "active_jobs": 11,
     "explicitly_junior": 0,
     "added": 0,
     "removed": 1,
     "changed": 0,
-    "unchanged": 12
+    "unchanged": 11
   },
   "by_source": [
     {
       "source": "ashby",
-      "jobs": 9
+      "jobs": 8
     },
     {
       "source": "greenhouse",
@@ -38,16 +38,12 @@
     {
       "company": "Loopio",
       "jobs": 1
-    },
-    {
-      "company": "Wealthsimple",
-      "jobs": 1
     }
   ],
   "by_category": [
     {
       "category": "Software Development",
-      "jobs": 7
+      "jobs": 6
     },
     {
       "category": "Cloud and DevOps",
@@ -76,10 +72,6 @@
       "jobs": 1
     },
     {
-      "location": "Remote (Canada)",
-      "jobs": 1
-    },
-    {
       "location": "Toronto, ON Hub",
       "jobs": 1
     }
@@ -87,10 +79,10 @@
   "new_jobs": [],
   "removed_jobs": [
     {
-      "job_id": "090e0854e6a2",
-      "title": "Web Developer",
-      "company": "Cohere",
-      "location": "Toronto"
+      "job_id": "e5d43dc7ca39",
+      "title": "Marketing Automation Developer (18-month contract)",
+      "company": "Wealthsimple",
+      "location": "Remote (Canada)"
     }
   ],
   "source_errors": []

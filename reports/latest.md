@@ -1,6 +1,6 @@
 # Toronto Tech Job Intelligence - Latest Report
 
-<!-- generated-at --> _Last meaningful update: 2026-12-08 22:23 UTC_
+<!-- generated-at --> _Last meaningful update: 2026-12-11 04:23 UTC_
 
 Entry-level technology roles in Toronto and the GTA, collected from public
 job-board APIs. This file is regenerated only when the underlying data changes.
@@ -9,11 +9,11 @@ job-board APIs. This file is regenerated only when the underlying data changes.
 
 | Metric | Value |
 |---|---|
-| Active postings tracked | 12 |
+| Active postings tracked | 11 |
 | New this run | 0 |
 | Removed / expired this run | 1 |
 | Updated postings | 0 |
-| Unchanged postings | 12 |
+| Unchanged postings | 11 |
 | Explicitly junior / intern / new-grad titles | 0 |
 
 ## New this run
@@ -24,7 +24,7 @@ _None._
 
 | Role | Company | Location |
 |---|---|---|
-| Web Developer | Cohere | Toronto |
+| Marketing Automation Developer (18-month contract) | Wealthsimple | Remote (Canada) |
 
 ## Updated postings
 
@@ -39,13 +39,12 @@ _None._
 | StackAdapt | 2 |
 | D2L | 1 |
 | Loopio | 1 |
-| Wealthsimple | 1 |
 
 ## Roles by category
 
 | Category | Postings |
 |---|---|
-| Software Development | 7 |
+| Software Development | 6 |
 | Cloud and DevOps | 4 |
 | Data and BI | 1 |
 
@@ -57,14 +56,13 @@ _None._
 | Canada | 3 |
 | Toronto | 2 |
 | Kitchener, Toronto, Winnipeg, Vancouver... | 1 |
-| Remote (Canada) | 1 |
 | Toronto, ON Hub | 1 |
 
 ## Sources
 
 | Source | Postings kept |
 |---|---|
-| ashby | 9 |
+| ashby | 8 |
 | greenhouse | 3 |
 
 ---
