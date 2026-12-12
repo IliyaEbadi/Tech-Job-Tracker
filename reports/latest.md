@@ -1,6 +1,6 @@
 # Toronto Tech Job Intelligence - Latest Report
 
-<!-- generated-at --> _Last meaningful update: 2026-12-11 04:23 UTC_
+<!-- generated-at --> _Last meaningful update: 2026-12-12 04:10 UTC_
 
 Entry-level technology roles in Toronto and the GTA, collected from public
 job-board APIs. This file is regenerated only when the underlying data changes.
@@ -9,11 +9,11 @@ job-board APIs. This file is regenerated only when the underlying data changes.
 
 | Metric | Value |
 |---|---|
-| Active postings tracked | 11 |
+| Active postings tracked | 10 |
 | New this run | 0 |
 | Removed / expired this run | 1 |
 | Updated postings | 0 |
-| Unchanged postings | 11 |
+| Unchanged postings | 10 |
 | Explicitly junior / intern / new-grad titles | 0 |
 
 ## New this run
@@ -24,7 +24,7 @@ _None._
 
 | Role | Company | Location |
 |---|---|---|
-| Marketing Automation Developer (18-month contract) | Wealthsimple | Remote (Canada) |
+| Security Engineer, Corporate Security | 1Password | Remote (United States \| Canada) |
 
 ## Updated postings
 
@@ -34,7 +34,7 @@ _None._
 
 | Company | Open tracked roles |
 |---|---|
-| 1Password | 4 |
+| 1Password | 3 |
 | Cohere | 3 |
 | StackAdapt | 2 |
 | D2L | 1 |
@@ -45,15 +45,15 @@ _None._
 | Category | Postings |
 |---|---|
 | Software Development | 6 |
-| Cloud and DevOps | 4 |
+| Cloud and DevOps | 3 |
 | Data and BI | 1 |
 
 ## Top locations
 
 | Location | Postings |
 |---|---|
-| Remote (United States \| Canada) | 4 |
 | Canada | 3 |
+| Remote (United States \| Canada) | 3 |
 | Toronto | 2 |
 | Kitchener, Toronto, Winnipeg, Vancouver... | 1 |
 | Toronto, ON Hub | 1 |
@@ -62,7 +62,7 @@ _None._
 
 | Source | Postings kept |
 |---|---|
-| ashby | 8 |
+| ashby | 7 |
 | greenhouse | 3 |
 
 ---
