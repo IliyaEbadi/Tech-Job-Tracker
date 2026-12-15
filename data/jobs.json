@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "job_count": 10,
+  "job_count": 11,
   "jobs": [
     {
       "job_id": "c78743ac8938",
@@ -128,6 +128,23 @@
         "software developer"
       ],
       "summary": "D2L is a cloud company that is modernizing education and building the Future of Work. The old models of teaching and learning are in the midst of the largest transformation in history, and D2L is at the heart of that fundamental shift. New models of teaching and learning enable..."
+    },
+    {
+      "job_id": "c77504cd9fda",
+      "title": "Site Reliability Engineering",
+      "company": "Geotab",
+      "location": "Oakville, Ontario - Canada",
+      "url": "https://job-boards.greenhouse.io/geotab/jobs/5509293008",
+      "source": "greenhouse",
+      "category": "Cloud and DevOps",
+      "employment_type": "",
+      "workplace_type": "",
+      "posted_at": "2026-12-14",
+      "first_seen": "2026-12-15",
+      "tags": [
+        "site reliability"
+      ],
+      "summary": "Who we are: Geotab ® is a global leader in IoT and connected transportation and certified “Great Place to Work™.” We are a company of diverse and talented individuals who work together to help businesses grow and succeed, and increase the safety and sustainability of our..."
     },
     {
       "job_id": "22eaf1254332",
