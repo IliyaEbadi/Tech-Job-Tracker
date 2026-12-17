@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15 08:38",
+  "generated_at": "2026-12-17 17:12",
   "totals": {
-    "active_jobs": 11,
+    "active_jobs": 10,
     "explicitly_junior": 0,
     "added": 1,
-    "removed": 0,
+    "removed": 2,
     "changed": 0,
-    "unchanged": 10
+    "unchanged": 9
   },
   "by_source": [
     {
@@ -15,20 +15,16 @@
     },
     {
       "source": "greenhouse",
-      "jobs": 4
+      "jobs": 3
     }
   ],
   "top_companies": [
     {
       "company": "1Password",
-      "jobs": 3
+      "jobs": 4
     },
     {
       "company": "Cohere",
-      "jobs": 3
-    },
-    {
-      "company": "StackAdapt",
       "jobs": 2
     },
     {
@@ -42,19 +38,27 @@
     {
       "company": "Loopio",
       "jobs": 1
+    },
+    {
+      "company": "StackAdapt",
+      "jobs": 1
     }
   ],
   "by_category": [
     {
       "category": "Software Development",
-      "jobs": 6
+      "jobs": 5
     },
     {
       "category": "Cloud and DevOps",
-      "jobs": 4
+      "jobs": 3
     },
     {
       "category": "Data and BI",
+      "jobs": 1
+    },
+    {
+      "category": "Support and Operations",
       "jobs": 1
     }
   ],
@@ -68,15 +72,15 @@
       "jobs": 3
     },
     {
-      "location": "Toronto",
-      "jobs": 2
-    },
-    {
       "location": "Kitchener, Toronto, Winnipeg, Vancouver, Canada Remote",
       "jobs": 1
     },
     {
       "location": "Oakville, Ontario - Canada",
+      "jobs": 1
+    },
+    {
+      "location": "Toronto",
       "jobs": 1
     },
     {
@@ -86,14 +90,27 @@
   ],
   "new_jobs": [
     {
-      "job_id": "c77504cd9fda",
-      "title": "Site Reliability Engineering",
-      "company": "Geotab",
-      "location": "Oakville, Ontario - Canada",
-      "category": "Cloud and DevOps",
-      "url": "https://job-boards.greenhouse.io/geotab/jobs/5509293008"
+      "job_id": "4ff94ed88002",
+      "title": "IT Support Engineer",
+      "company": "1Password",
+      "location": "Canada",
+      "category": "Support and Operations",
+      "url": "https://jobs.ashbyhq.com/1password/18e4123e-3edf-4ee5-9b08-f05c9a20b278"
     }
   ],
-  "removed_jobs": [],
+  "removed_jobs": [
+    {
+      "job_id": "dcbd5885e682",
+      "title": "Product Security Engineer, North Security",
+      "company": "Cohere",
+      "location": "Toronto"
+    },
+    {
+      "job_id": "68883c585886",
+      "title": "Full Stack Engineer",
+      "company": "StackAdapt",
+      "location": "Canada"
+    }
+  ],
   "source_errors": []
 }
