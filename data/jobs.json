@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "job_count": 10,
+  "job_count": 13,
   "jobs": [
     {
       "job_id": "c78743ac8938",
@@ -86,6 +86,60 @@
       "workplace_type": "Remote",
       "posted_at": "2026-11-06",
       "first_seen": "2026-11-07",
+      "tags": [
+        "remote",
+        "software engineer"
+      ],
+      "summary": "WHO ARE WE? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI..."
+    },
+    {
+      "job_id": "2dfbce7ed0a8",
+      "title": "Software Engineer, Product Infrastructure — Cloud Platform",
+      "company": "Cohere",
+      "location": "Canada",
+      "url": "https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8",
+      "source": "ashby",
+      "category": "Software Development",
+      "employment_type": "Full-time",
+      "workplace_type": "Remote",
+      "posted_at": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "tags": [
+        "remote",
+        "software engineer"
+      ],
+      "summary": "WHO ARE WE? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI..."
+    },
+    {
+      "job_id": "ca5e698d1d0b",
+      "title": "Software Engineer, Product Infrastructure — Performance and Scalability",
+      "company": "Cohere",
+      "location": "Canada",
+      "url": "https://jobs.ashbyhq.com/cohere/35d85b09-5ba2-4855-87b0-eb195e2b6f91",
+      "source": "ashby",
+      "category": "Software Development",
+      "employment_type": "Full-time",
+      "workplace_type": "Remote",
+      "posted_at": "2026-12-18",
+      "first_seen": "2026-12-18",
+      "tags": [
+        "remote",
+        "software engineer"
+      ],
+      "summary": "WHO ARE WE? Cohere is the leading security-first enterprise AI company. We build cutting-edge foundation AI models and end-to-end products that are designed to solve real-world business problems. We’re training and deploying frontier models for enterprises who are building AI..."
+    },
+    {
+      "job_id": "f1c307a89331",
+      "title": "Software Engineer, Product Infrastructure — Reliability & Observability",
+      "company": "Cohere",
+      "location": "Toronto",
+      "url": "https://jobs.ashbyhq.com/cohere/c0643e5b-41e0-468d-bec9-62f93eae841c",
+      "source": "ashby",
+      "category": "Software Development",
+      "employment_type": "Full-time",
+      "workplace_type": "Remote",
+      "posted_at": "2026-12-18",
+      "first_seen": "2026-12-18",
       "tags": [
         "remote",
         "software engineer"
